@@ -1,0 +1,1 @@
+"I am Alpha and Omega, the beginning and the end. I will give unto him that is athirst of the fountain of the water of life freely."
